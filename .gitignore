@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+*.token
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# AI media outputs - keep large/generated assets local by default
+02_video_production/exports/
+02_video_production/projects/
+02_video_production/assets/raw/
+03_image_production/raw_outputs/
+03_image_production/edited/
+03_image_production/final/
+
+# Temporary and archive areas
+00_inbox/
+99_archive/
+
+# Job/runtime logs
+**/jobs/*.jsonl
+**/jobs/*.log
+logs/

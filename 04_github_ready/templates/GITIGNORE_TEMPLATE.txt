@@ -1,0 +1,14 @@
+.env
+.env.*
+node_modules/
+__pycache__/
+.venv/
+outputs/
+exports/
+raw_outputs/
+*.mp4
+*.mov
+*.avi
+*.png
+*.jpg
+*.jpeg
