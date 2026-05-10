@@ -38,6 +38,9 @@ Thumbs.db
 99_archive/
 
 # Job/runtime logs
+02_video_production/jobs/
+03_image_production/jobs/
+**/jobs/*.json
 **/jobs/*.jsonl
 **/jobs/*.log
 logs/
